@@ -1,0 +1,23 @@
+{
+  "name": "playwright-demowebshop",
+  "version": "1.0.0",
+  "description": "Playwright + JavaScript + Cucumber + POM Framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cross-env HEADLESS=false cucumber-js",
+    "test:headless": "cross-env HEADLESS=true cucumber-js",
+    "test:tags": "cucumber-js --tags",
+    "report": "node reports/report.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^11.3.0",
+    "@playwright/test": "^1.54.2",
+    "cross-env": "^7.0.3",
+    "dotenv": "^17.2.1",
+    "multiple-cucumber-html-reporter": "^3.9.0"
+  }
+}

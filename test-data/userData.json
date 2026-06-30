@@ -1,0 +1,17 @@
+{
+  "validUser": {
+    "gender": "Male",
+    "firstName": "John",
+    "lastName": "Doe",
+    "password": "Password@123",
+    "confirmPassword": "Password@123"
+  },
+  "invalidUser": {
+    "gender": "Male",
+    "firstName": "",
+    "lastName": "",
+    "email": "invalid@email",
+    "password": "123",
+    "confirmPassword": "456"
+  }
+}

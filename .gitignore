@@ -1,0 +1,11 @@
+node_modules/
+test-results/
+playwright-report/
+reports/
+screenshots/
+videos/
+traces/
+
+.env
+
+package-lock.json
